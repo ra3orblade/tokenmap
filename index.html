@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tokenmap</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <canvas id="city"></canvas>
+    <div id="labels"></div>
+
+    <header id="hud">
+      <h1>Tokenmap</h1>
+      <p id="stats"></p>
+    </header>
+
+    <nav id="controls">
+      <div class="group" data-group="metric">
+        <span>Height</span>
+        <button data-value="total" class="on">Total</button>
+        <button data-value="output">Output</button>
+        <button data-value="input">Input</button>
+        <button data-value="cacheWrite">Cache write</button>
+        <button data-value="cacheRead">Cache read</button>
+        <button data-value="activity">Activity</button>
+      </div>
+      <div class="group" data-group="color">
+        <span>Color</span>
+        <button data-value="mix" class="on">Token mix</button>
+        <button data-value="model">Model</button>
+      </div>
+      <div class="group" data-group="scale">
+        <span>Scale</span>
+        <button data-value="sqrt" class="on">Sqrt</button>
+        <button data-value="linear">Linear</button>
+      </div>
+    </nav>
+
+    <aside id="legend"></aside>
+    <div id="tooltip" hidden></div>
+    <div id="empty" hidden>
+      No usage data found. Run <code>npm run scan</code> and reload.
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

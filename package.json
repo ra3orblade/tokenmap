@@ -1,0 +1,19 @@
+{
+  "name": "tokenmap",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "scan": "node scripts/scan.mjs",
+    "dev": "npm run scan && vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "widget": "npm run scan && node scripts/widget.mjs"
+  },
+  "dependencies": {
+    "three": "^0.186.1"
+  },
+  "devDependencies": {
+    "vite": "^8.3.2"
+  }
+}
